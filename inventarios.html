@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Inventarios - Grupo Premier GT</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js"></script>
+</head>
+<body onload="checkLogin(); renderInventory()">
+
+<nav class="navbar">
+    <h2>Inventarios</h2>
+    <div>
+        <a href="dashboard.html"><i class="fa-solid fa-house"></i> Inicio</a>
+        <a href="#" onclick="logout()"><i class="fa-solid fa-right-from-bracket"></i> Cerrar Sesión</a>
+    </div>
+</nav>
+
+<div class="container">
+    <h1>Inventarios</h1>
+    <section class="card">
+        <h3>Agregar / Editar Producto</h3>
+        <form id="inventoryForm">
+            <input type="hidden" id="inventoryId">
+            <input type="text" id="inventoryName" placeholder="Nombre del producto" required>
+            <input type="number" id="inventoryQty" placeholder="Cantidad" required>
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Guardar</button>
+            </div>
+        </form>
+    </section>
+
+    <section class="card">
+        <h3>Lista de Inventarios</h3>
+        <table>
+            <thead>
+                <tr><th>ID</th><th>Producto</th><th>Cantidad</th><th>Acciones</th></tr>
+            </thead>
+            <tbody id="inventoryTable"></tbody>
+        </table>
+    </section>
+</div>
+</body>
+</html>

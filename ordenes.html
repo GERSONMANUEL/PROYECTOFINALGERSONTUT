@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Órdenes - Grupo Premier GT</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js"></script>
+</head>
+<body onload="checkLogin(); renderOrders()">
+
+<nav class="navbar">
+    <h2>Órdenes</h2>
+    <div>
+        <a href="dashboard.html"><i class="fa-solid fa-house"></i> Inicio</a>
+        <a href="#" onclick="logout()"><i class="fa-solid fa-right-from-bracket"></i> Cerrar Sesión</a>
+    </div>
+</nav>
+
+<div class="container">
+    <h1>Órdenes de Trabajo</h1>
+    <section class="card">
+        <h3>Agregar / Editar Orden</h3>
+        <form id="ordersForm">
+            <input type="hidden" id="orderId">
+            <input type="text" id="orderDesc" placeholder="Descripción de la orden" required>
+            <input type="date" id="orderDate" required>
+            <select id="orderStatus">
+                <option value="Pendiente">Pendiente</option>
+                <option value="Completada">Completada</option>
+            </select>
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Guardar</button>
+            </div>
+        </form>
+    </section>
+
+    <section class="card">
+        <h3>Lista de Órdenes</h3>
+        <div class="filters">
+            <button class="btn-filter" onclick="filterByState('ordersTable','all')">Todas</button>
+            <button class="btn-filter" onclick="filterByState('ordersTable','Completada')">Completadas</button>
+            <button class="btn-filter" onclick="filterByState('ordersTable','Pendiente')">Pendientes</button>
+        </div>
+        <table>
+            <thead>
+                <tr><th>ID</th><th>Descripción</th><th>Fecha</th><th>Estado</th><th>Acciones</th></tr>
+            </thead>
+            <tbody id="ordersTable"></tbody>
+        </table>
+    </section>
+</div>
+</body>
+</html>

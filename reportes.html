@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Reportes - Grupo Premier GT</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js"></script>
+</head>
+<body onload="checkLogin(); renderInventory(); renderOrders();">
+
+<nav class="navbar">
+    <h2>Reportes</h2>
+    <div>
+        <a href="dashboard.html"><i class="fa-solid fa-house"></i> Inicio</a>
+        <a href="#" onclick="logout()"><i class="fa-solid fa-right-from-bracket"></i> Cerrar Sesión</a>
+    </div>
+</nav>
+
+<div class="container">
+    <h1>Reportes</h1>
+    <section class="card">
+        <h3>Inventarios</h3>
+        <table>
+            <thead>
+                <tr><th>ID</th><th>Producto</th><th>Cantidad</th></tr>
+            </thead>
+            <tbody id="inventoryTable"></tbody>
+        </table>
+    </section>
+
+    <section class="card">
+        <h3>Órdenes</h3>
+        <table>
+            <thead>
+                <tr><th>ID</th><th>Descripción</th><th>Fecha</th><th>Estado</th></tr>
+            </thead>
+            <tbody id="ordersTable"></tbody>
+        </table>
+    </section>
+</div>
+</body>
+</html>

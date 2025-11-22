@@ -1,0 +1,152 @@
+/* === Estilos Modernos para Grupo Premier GT === */
+:root {
+  --primary: #2a7de1;
+  --primary-dark: #1b58a3;
+  --secondary: #f5f7fa;
+  --text-dark: #1f1f1f;
+  --text-light: #6b6b6b;
+  --success: #28a745;
+  --danger: #dc3545;
+  --warning: #ffc107;
+  --radius: 12px;
+  --shadow: 0 4px 14px rgba(0,0,0,0.1);
+  --transition: 0.25s ease;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* === Estilo general === */
+body {
+  margin: 0;
+  background: var(--secondary);
+  color: var(--text-dark);
+}
+
+h1, h2, h3 {
+  margin: 0 0 10px 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin-bottom: 20px;
+}
+
+button, .btn {
+  padding: 12px 20px;
+  border-radius: var(--radius);
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  transition: var(--transition);
+}
+
+.btn-primary { background: var(--primary); color: #fff; }
+.btn-primary:hover { background: var(--primary-dark); }
+
+.btn-danger { background: var(--danger); color: #fff; }
+.btn-danger:hover { background: #b52b38; }
+
+.btn-warning { background: var(--warning); color: #000; }
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  border-radius: var(--radius);
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  transition: var(--transition);
+}
+
+input:focus, select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 5px rgba(0,123,255,0.3);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+th { background: var(--primary); color: #fff; padding: 14px; }
+td { padding: 12px; border-bottom: 1px solid #eee; }
+tr:hover { background: #f1f6ff; }
+
+.login-box {
+  width: 380px;
+  margin: 80px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+
+.login-box h2 { margin-bottom: 20px; }
+
+.navbar {
+  background: var(--primary);
+  padding: 15px 20px;
+  color: #fff;
+  box-shadow: var(--shadow);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar a {
+  color: #fff;
+  margin-left: 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: var(--transition);
+}
+.navbar a:hover { opacity: 0.7; }
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.dashboard-card {
+  padding: 20px;
+  background: #fff;
+  border-radius: var(--radius);
+  text-align: center;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+  cursor: pointer;
+}
+
+.dashboard-card:hover { transform: translateY(-4px); }
+
+.dashboard-card h2 { margin-bottom: 10px; color: var(--primary); }
+
+.filters { display: flex; gap: 10px; margin-bottom: 20px; }
+.btn-filter {
+  padding: 10px 16px;
+  border-radius: var(--radius);
+  border: none;
+  background: var(--primary);
+  color: #fff;
+  cursor: pointer;
+  transition: var(--transition);
+}
+.btn-filter:hover { background: var(--primary-dark); }
+
+form .form-actions { display: flex; gap: 10px; margin-top: 10px; }
